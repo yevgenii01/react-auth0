@@ -38,7 +38,7 @@
   "devDependencies": {
     "@babel/core": "^7.23.0",
     "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.2.0",
     "@vitejs/plugin-react": "^4.3.4",
     "babel-jest": "^29.7.0",
